@@ -1,0 +1,130 @@
+{
+  "metadata": {
+    "total_stickers": 20,
+    "export_date": "2025-08-28T02:50:23.506059",
+    "encryption_method": "XOR-based with SHA-256",
+    "master_key_hash": "0bb4fcfe4824b95d"
+  },
+  "stickers": {
+    "STK_1C63D316": {
+      "encrypted_content": "ptH+xRADDVcpdz8AJwZeBDh4bwgcFUROCFkEAhkJAghNEGo=",
+      "content_hash": "1c63d316b1a6794462e41287cc7f0e0e54a9d1083cb65283cb6e52a7769f0795",
+      "created": "2025-08-28T02:50:23.505476",
+      "length": 32
+    },
+    "STK_14907180": {
+      "encrypted_content": "ptH+zRAECUc+PzgIPEpeGX8gJwRIUFIdHxYHExwHCA5WBmo=",
+      "content_hash": "14907180b6cf017d3a709f2a98d39f9d311a7135e820e358d1f3d7f13888a8b2",
+      "created": "2025-08-28T02:50:23.505508",
+      "length": 32
+    },
+    "STK_40AB573B": {
+      "encrypted_content": "ptH+whAOB141ODtNNwVCGH88KgAaRhk=",
+      "content_hash": "40ab573b34a1ace41b97601a5fec0304ac69c4512bd136ffc8313e0368ae5fa3",
+      "created": "2025-08-28T02:50:23.505515",
+      "length": 20
+    },
+    "STK_A4B35C6E": {
+      "encrypted_content": "ptH+wRAbHFMgdy8CIQYbSj44OAARQRk=",
+      "content_hash": "a4b35c6edd69fbb3e28518178a20ccaee718719716e5045d932e93e5f3089eae",
+      "created": "2025-08-28T02:50:23.505520",
+      "length": 20
+    },
+    "STK_579E43FB": {
+      "encrypted_content": "ptH+7RAcDVMrJGwMPA8XHTAmKxJIRl8LS14PFwoaSwRZDWMQZTodJCtTSyVg",
+      "content_hash": "579e43fb5c5f60e693f3cd7c03a587512cf25a2f04e155df7c1f137fe3c18bf6",
+      "created": "2025-08-28T02:50:23.505527",
+      "length": 42
+    },
+    "STK_A40CCDDA": {
+      "encrypted_content": "ptHC2xAcAFs3PGwPJw0bSjsmKgAFElUHDFEPBFY=",
+      "content_hash": "a40ccdda45dff183c25c80f33391c918f6cf67e0e558654642ead4bbb2584bf1",
+      "created": "2025-08-28T02:50:23.505532",
+      "length": 26
+    },
+    "STK_B4952F23": {
+      "encrypted_content": "ptH+zhAACUIpPiIIPRkXBjA7JBJIVVgcDFMFAwtOBAkYGisRaw==",
+      "content_hash": "b4952f2381f8871dfe1cec3cb2de58df461af992b295cffc9044698bc78fb503",
+      "created": "2025-08-28T02:50:23.505537",
+      "length": 34
+    },
+    "STK_970BD009": {
+      "encrypted_content": "ptH+0xAKDRIgODkfPQ9bDHN0KhcNQE4BBVNKExQdDkdREGQQJDQAOnc=",
+      "content_hash": "970bd009e59e14d25776eff8a2a415813488a65765a39b89b230a072022bb5e5",
+      "created": "2025-08-28T02:50:23.505542",
+      "length": 38
+    },
+    "STK_6C66F2A6": {
+      "encrypted_content": "ptH3whARB0e719UfK0pTBTY6KEEPQFIPHxg=",
+      "content_hash": "6c66f2a6fecda6b64691589ead955b28d20cc3dfb5061519f60ed53f5463ea27",
+      "created": "2025-08-28T02:50:23.505546",
+      "length": 21
+    },
+    "STK_F340E081": {
+      "encrypted_content": "ptH3wRAEDVMrOWwLPAVaSiY7OhNIX14dH1cBEwtA",
+      "content_hash": "f340e08170943c82883a6806382e5b243f13b9010f3b47dacccacb86b9f4ffa1",
+      "created": "2025-08-28T02:50:23.505550",
+      "length": 27
+    },
+    "STK_D8CBDE3C": {
+      "encrypted_content": "ptH/wxAcB1U8IyQIPEpAD381LAkBV0ELS1sFBB1A",
+      "content_hash": "d8cbde3caead4d462b391ddb660ec0572da66bb5ca8926f969888a1f2b9628fa",
+      "created": "2025-08-28T02:50:23.505554",
+      "length": 27
+    },
+    "STK_F452A371": {
+      "encrypted_content": "ptH3wBAfDV41dygCIA8W",
+      "content_hash": "f452a371c9ec83fc498eb9e63376a9f091dd804732377409c548d771882c72a0",
+      "created": "2025-08-28T02:50:23.505559",
+      "length": 12
+    },
+    "STK_5D927010": {
+      "encrypted_content": "ptH05RAbHFMgdz8ZPAVZDXE=",
+      "content_hash": "5d927010bf329c8f20c2f7fdf5eef1927f8ba1f27fc5d099c18962b7beb77fef",
+      "created": "2025-08-28T02:50:23.505562",
+      "length": 14
+    },
+    "STK_A1ACF438": {
+      "encrypted_content": "ptH/wBAKDRItPy0DJQxCBnE=",
+      "content_hash": "a1acf438b959187fd21fd686239c35a08c8f677a4b590e5c43891b6e161c992d",
+      "created": "2025-08-28T02:50:23.505566",
+      "length": 14
+    },
+    "STK_EC29647A": {
+      "encrypted_content": "ptHC+NLI5dDA1aPVwUpyBz0mLgINEkMGDhYfGBMABBBWTQ==",
+      "content_hash": "ec29647a46c6d53c86d11fd733ee01545d5f249b19d7ae5730e054c2b1e9504b",
+      "created": "2025-08-28T02:50:23.505570",
+      "length": 25
+    },
+    "STK_5E711BE4": {
+      "encrypted_content": "ptHC6dLI5dDA1aPVwUp6AywgLgoNQRcPGVNKBgoBBAEYGisRZT4XMXlCSi8nCCge",
+      "content_hash": "5e711be4e5be4bca82ccda541a97867640e2e9b5f15d63e8a5536a2d40df0ebc",
+      "created": "2025-08-28T02:50:23.505582",
+      "length": 39
+    },
+    "STK_ADA36BB2": {
+      "encrypted_content": "ptH3zxADDVcpdy0Dbg9OD387IUERXUIcS1EFFxQdRQ==",
+      "content_hash": "ada36bb2ac8c775eb4cbf0a9b635f23eac02277bdcdcca4f4b2d4398600929c1",
+      "created": "2025-08-28T02:50:23.505586",
+      "length": 28
+    },
+    "STK_29D66D4C": {
+      "encrypted_content": "ptHy6hAbHFMgdzwMPRleBTE1OwRG",
+      "content_hash": "29d66d4c47154415ce3d8ba74a968c4461084d7d760a76dd3fc2a33b297669a7",
+      "created": "2025-08-28T02:50:23.505590",
+      "length": 18
+    },
+    "STK_A1286E68": {
+      "encrypted_content": "ptHq0BAbAFs3MmwPPANQAit6",
+      "content_hash": "a1286e6818058fda970f7b2ba517e9ef9301d3f2fe2e49bf69a05a1063583fe1",
+      "created": "2025-08-28T02:50:23.505596",
+      "length": 15
+    },
+    "STK_F79A2790": {
+      "encrypted_content": "ptHoxhALDV48NT4MOg8XDykxPRhIX1gDDlgeWA==",
+      "content_hash": "f79a2790c52908cb9691995828f70172bbfad00e614cd28eec4a04fc6498d5eb",
+      "created": "2025-08-28T02:50:23.505600",
+      "length": 25
+    }
+  }
+}
